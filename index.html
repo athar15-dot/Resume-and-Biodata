@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohammed Athar Keni | AI Enthusiast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<b>MAK.</b>
+<button id="tp" class="on">Portfolio</button><button id="tb">Biodata</button>
+</nav>
+<main>
+<div id="port">
+<section id="home">
+<span class="mu">Hi, I’m</span>
+<h1>Mohammed Athar Keni</h1>
+<p>AI enthusiast and 5th semester CS student who builds AI-powered backends.</p>
+<a class="btn" href="#projects">View Projects</a><a class="btn o" href="#contact">Get In Touch</a>
+</section>
+
+<section id="about">
+<h2>01. Objective</h2>
+<p>A curious and driven AI enthusiast pursuing Computer Science, passionate about turning machine learning and deep learning ideas into practical, working systems. I enjoy building intelligent backends that learn from data, make reliable predictions and solve real-world problems such as road safety and digital payment security.</p>
+<p>As a fresher, I aim to grow into an AI/ML engineer who writes clean, efficient code and ships models that make a genuine difference, by continuously learning new techniques and applying them to real challenges.</p>
+<div class="stats">
+<div class="card"><b>2</b>Projects</div><div class="card"><b>10</b>Technologies</div><div class="card"><b>24+</b>Hour Builds</div>
+</div>
+</section>
+
+<section id="skills">
+<h2>02. Technical Skills</h2>
+<div class="card"><h3>🎨 Frontend</h3><div class="tags"><span>HTML</span><span>CSS</span></div></div>
+<div class="card"><h3>⚙️ Backend (AI-powered)</h3><div class="tags"><span>Python</span><span>Java</span><span>C</span></div></div>
+<div class="card"><h3>🧠 AI / ML (from projects)</h3><div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>TensorFlow</span><span>CNN</span></div></div>
+</section>
+
+<section id="projects">
+<h2>03. Projects</h2>
+<div class="card"><h3>📁 01 · AI Driver Drowsiness Alert System</h3>
+<p class="mu">A deep learning system that uses a CNN to detect signs of driver drowsiness from facial features and raises a timely alert to help prevent road accidents.</p>
+<div class="tags"><span>Python</span><span>TensorFlow</span><span>CNN</span><span>NumPy</span></div></div>
+<div class="card"><h3>💳 02 · UPI Fraud Detection System</h3>
+<p class="mu">A machine learning model that analyses UPI transaction patterns to flag suspicious and fraudulent payments, built with a full data preprocessing and evaluation pipeline.</p>
+<div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div></div>
+</section>
+
+<section id="education">
+<h2>04. Education</h2>
+<div class="card"><h3>🎓 Bachelor of Engineering in Computer Science</h3>
+<p class="mu">Smt. Kamala and Sri Venkappa M. Agadi College of Engineering &amp; Technology<br>Affiliated to VTU (Visvesvaraya Technological University), Belagavi<br>5th Semester • Currently Pursuing</p></div>
+</section>
+
+<section id="contact">
+<h2>05. Get In Touch</h2>
+<p>I’m open to internships, collaborations and new opportunities. Say hello!</p>
+<a class="btn" href="mailto:mdatharathar884@gmail.com">✉ mdatharathar884@gmail.com</a>
+<a class="btn o" href="https://github.com/athar15-dot">⌘ github.com/athar15-dot</a>
+<div class="card" style="margin-top:14px"><h3>⌂ Location</h3><span class="mu">Hangal, Karnataka</span></div>
+</section>
+</div>
+
+<div id="bio">
+<section>
+<h2>Biodata</h2>
+<h1>Mohammed Athar Keni</h1>
+<div class="card"><h3>Personal Details</h3><table>
+<tr><td>Date of Birth</td><td>15/08/2006</td></tr>
+<tr><td>Gender</td><td>Male</td></tr>
+<tr><td>Nationality</td><td>Indian</td></tr>
+<tr><td>Languages Known</td><td>English, Hindi, Kannada</td></tr>
+</table></div>
+<div class="card"><h3>Contact Details</h3><table>
+<tr><td>Phone</td><td>8105542552</td></tr>
+<tr><td>Email</td><td>mdatharathar884@gmail.com</td></tr>
+<tr><td>Address</td><td>#04 Vijayanagar, Hangal, Karnataka</td></tr>
+</table></div>
+<div class="card"><h3>Education</h3><table>
+<tr><td>B.E. (Pursuing)</td><td>Computer Science, Smt. Kamala and Sri Venkappa M. Agadi College of Engineering &amp; Technology, VTU Belagavi, 5th Semester</td></tr>
+<tr><td>PUC</td><td>KLE Independent PU College, Hangal</td></tr>
+<tr><td>SSLC</td><td>Al-Hasnath Academy Urdu High School, Hangal</td></tr>
+</table></div>
+<div class="card"><h3>Skills &amp; Requirements</h3>
+<div class="tags"><span>Python</span><span>Java</span><span>C</span><span>AI/ML</span><span>HTML</span><span>CSS</span></div></div>
+<div class="card"><h3>Key Projects</h3><table>
+<tr><td>01</td><td>AI Driver Drowsiness Alert System</td></tr>
+<tr><td>02</td><td>UPI Fraud Detection System</td></tr>
+</table></div>
+<div class="card"><h3>Hobbies</h3>
+<div class="tags"><span>Gym &amp; Fitness</span><span>Sports</span><span>Learning</span></div></div>
+<div class="card"><h3>Family Details</h3><table>
+<tr><td>Father’s Name</td><td>Mohammed Saleem Keni</td></tr>
+<tr><td>Mother’s Name</td><td>Abeda Begum</td></tr>
+</table></div>
+</section>
+</div>
+</main>
+<footer>Designed &amp; built by <b>Mohammed Athar Keni</b></footer>
+<script>
+(function(){
+var tp=document.getElementById('tp'),tb=document.getElementById('tb');
+function set(b){document.body.classList.toggle('bio',b);tb.className=b?'on':'';tp.className=b?'':'on';window.scrollTo(0,0)}
+tp.onclick=function(){set(false);history.replaceState(null,'','#home')};
+tb.onclick=function(){set(true);history.replaceState(null,'','#biodata')};
+if(location.hash==='#biodata')set(true);
+})();
+</script>
+</body>
+</html>
